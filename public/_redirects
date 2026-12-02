@@ -2,5 +2,7 @@
 /prop-firm /prop-firm.html 200
 /platforms /platforms.html 200
 /company /company.html 200
-/client-portal /client-portal.html 200
+/markets /brokerage 301
+/client-portal https://trade.dna.work.gd/ 301
+/client-portal.html https://trade.dna.work.gd/ 301!
 /legal /legal.html 200
